@@ -1,0 +1,3 @@
+{
+  "functions": { "api/ocr.js": { "maxDuration": 60 } }
+}
